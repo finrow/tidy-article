@@ -1,0 +1,634 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D3758560303B60690025ED67 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D375855F303B60690025ED67 /* AppDelegate.swift */; };
+		D3758564303B60690025ED67 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = D3758562303B60690025ED67 /* Main.html */; };
+		D3758566303B60690025ED67 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = D3758565303B60690025ED67 /* Icon.png */; };
+		D3758568303B60690025ED67 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = D3758567303B60690025ED67 /* Style.css */; };
+		D375856A303B60690025ED67 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3758569303B60690025ED67 /* SceneDelegate.swift */; };
+		D375856C303B60690025ED67 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D375856B303B60690025ED67 /* ViewController.swift */; };
+		D375856F303B60690025ED67 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D375856D303B60690025ED67 /* LaunchScreen.storyboard */; };
+		D3758572303B60690025ED67 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D3758570303B60690025ED67 /* Main.storyboard */; };
+		D375857A303B606A0025ED67 /* Tidy Article PDF Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D3758579303B606A0025ED67 /* Tidy Article PDF Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D375857F303B606A0025ED67 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D375857E303B606A0025ED67 /* SafariWebExtensionHandler.swift */; };
+		D3758581303B606A0025ED67 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D3758573303B606A0025ED67 /* Assets.xcassets */; };
+		D3758596303B606A0025ED67 /* extractor.js in Resources */ = {isa = PBXBuildFile; fileRef = D375858C303B606A0025ED67 /* extractor.js */; };
+		D3758597303B606A0025ED67 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = D375858D303B606A0025ED67 /* background.js */; };
+		D375859A303B606A0025ED67 /* print.html in Resources */ = {isa = PBXBuildFile; fileRef = D3758590303B606A0025ED67 /* print.html */; };
+		D375859C303B606A0025ED67 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = D3758592303B606A0025ED67 /* icons */; };
+		D375859D303B606A0025ED67 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = D3758593303B606A0025ED67 /* manifest.json */; };
+		D375859E303B606A0025ED67 /* print.css in Resources */ = {isa = PBXBuildFile; fileRef = D3758594303B606A0025ED67 /* print.css */; };
+		D375859F303B606A0025ED67 /* print.js in Resources */ = {isa = PBXBuildFile; fileRef = D3758595303B606A0025ED67 /* print.js */; };
+		D37585A0303B606A0025ED67 /* prepare-page.js in Resources */ = {isa = PBXBuildFile; fileRef = D37585A1303B606A0025ED67 /* prepare-page.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D375857B303B606A0025ED67 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D3758554303B60690025ED67 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D3758578303B606A0025ED67;
+			remoteInfo = "Tidy Article PDF Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D3758587303B606A0025ED67 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D375857A303B606A0025ED67 /* Tidy Article PDF Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D375855C303B60690025ED67 /* Tidy Article PDF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Tidy Article PDF.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D375855F303B60690025ED67 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D3758563303B60690025ED67 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		D3758565303B60690025ED67 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		D3758567303B60690025ED67 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		D3758569303B60690025ED67 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		D375856B303B60690025ED67 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		D375856E303B60690025ED67 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D3758571303B60690025ED67 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D3758573303B606A0025ED67 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D3758574303B606A0025ED67 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D3758579303B606A0025ED67 /* Tidy Article PDF Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Tidy Article PDF Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D375857E303B606A0025ED67 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		D3758580303B606A0025ED67 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D375858C303B606A0025ED67 /* extractor.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = extractor.js; path = extractor.js; sourceTree = "<group>"; };
+		D375858D303B606A0025ED67 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = background.js; sourceTree = "<group>"; };
+		D3758590303B606A0025ED67 /* print.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = print.html; path = print.html; sourceTree = "<group>"; };
+		D3758592303B606A0025ED67 /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = icons; sourceTree = "<group>"; };
+		D3758593303B606A0025ED67 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = manifest.json; sourceTree = "<group>"; };
+		D3758594303B606A0025ED67 /* print.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = print.css; path = print.css; sourceTree = "<group>"; };
+		D3758595303B606A0025ED67 /* print.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = print.js; path = print.js; sourceTree = "<group>"; };
+		D37585A1303B606A0025ED67 /* prepare-page.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = prepare-page.js; path = prepare-page.js; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D3758559303B60690025ED67 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3758576303B606A0025ED67 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D3758553303B60690025ED67 = {
+			isa = PBXGroup;
+			children = (
+				D375855E303B60690025ED67 /* Tidy Article PDF */,
+				D375857D303B606A0025ED67 /* Tidy Article PDF Extension */,
+				D375855D303B60690025ED67 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D375855D303B60690025ED67 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D375855C303B60690025ED67 /* Tidy Article PDF.app */,
+				D3758579303B606A0025ED67 /* Tidy Article PDF Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D375855E303B60690025ED67 /* Tidy Article PDF */ = {
+			isa = PBXGroup;
+			children = (
+				D375855F303B60690025ED67 /* AppDelegate.swift */,
+				D3758569303B60690025ED67 /* SceneDelegate.swift */,
+				D375856B303B60690025ED67 /* ViewController.swift */,
+				D375856D303B60690025ED67 /* LaunchScreen.storyboard */,
+				D3758570303B60690025ED67 /* Main.storyboard */,
+				D3758573303B606A0025ED67 /* Assets.xcassets */,
+				D3758574303B606A0025ED67 /* Info.plist */,
+				D3758561303B60690025ED67 /* Resources */,
+			);
+			path = "Tidy Article PDF";
+			sourceTree = "<group>";
+		};
+		D3758561303B60690025ED67 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D3758562303B60690025ED67 /* Main.html */,
+				D3758565303B60690025ED67 /* Icon.png */,
+				D3758567303B60690025ED67 /* Style.css */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D375857D303B606A0025ED67 /* Tidy Article PDF Extension */ = {
+			isa = PBXGroup;
+			children = (
+				D375858B303B606A0025ED67 /* Resources */,
+				D375857E303B606A0025ED67 /* SafariWebExtensionHandler.swift */,
+				D3758580303B606A0025ED67 /* Info.plist */,
+			);
+			path = "Tidy Article PDF Extension";
+			sourceTree = "<group>";
+		};
+		D375858B303B606A0025ED67 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D375858C303B606A0025ED67 /* extractor.js */,
+				D375858D303B606A0025ED67 /* background.js */,
+				D37585A1303B606A0025ED67 /* prepare-page.js */,
+				D3758590303B606A0025ED67 /* print.html */,
+				D3758592303B606A0025ED67 /* icons */,
+				D3758593303B606A0025ED67 /* manifest.json */,
+				D3758594303B606A0025ED67 /* print.css */,
+				D3758595303B606A0025ED67 /* print.js */,
+			);
+			name = Resources;
+			path = "../Source/tidy-article-pdf";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D375855B303B60690025ED67 /* Tidy Article PDF */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3758588303B606A0025ED67 /* Build configuration list for PBXNativeTarget "Tidy Article PDF" */;
+			buildPhases = (
+				D3758558303B60690025ED67 /* Sources */,
+				D3758559303B60690025ED67 /* Frameworks */,
+				D375855A303B60690025ED67 /* Resources */,
+				D3758587303B606A0025ED67 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D375857C303B606A0025ED67 /* PBXTargetDependency */,
+			);
+			name = "Tidy Article PDF";
+			packageProductDependencies = (
+			);
+			productName = "Tidy Article PDF";
+			productReference = D375855C303B60690025ED67 /* Tidy Article PDF.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D3758578303B606A0025ED67 /* Tidy Article PDF Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3758584303B606A0025ED67 /* Build configuration list for PBXNativeTarget "Tidy Article PDF Extension" */;
+			buildPhases = (
+				D3758575303B606A0025ED67 /* Sources */,
+				D3758576303B606A0025ED67 /* Frameworks */,
+				D3758577303B606A0025ED67 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Tidy Article PDF Extension";
+			packageProductDependencies = (
+			);
+			productName = "Tidy Article PDF Extension";
+			productReference = D3758579303B606A0025ED67 /* Tidy Article PDF Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D3758554303B60690025ED67 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					D375855B303B60690025ED67 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					D3758578303B606A0025ED67 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = D3758557303B60690025ED67 /* Build configuration list for PBXProject "Tidy Article PDF" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D3758553303B60690025ED67;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D375855D303B60690025ED67 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D375855B303B60690025ED67 /* Tidy Article PDF */,
+				D3758578303B606A0025ED67 /* Tidy Article PDF Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D375855A303B60690025ED67 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3758566303B60690025ED67 /* Icon.png in Resources */,
+				D3758572303B60690025ED67 /* Main.storyboard in Resources */,
+				D375856F303B60690025ED67 /* LaunchScreen.storyboard in Resources */,
+				D3758564303B60690025ED67 /* Main.html in Resources */,
+				D3758581303B606A0025ED67 /* Assets.xcassets in Resources */,
+				D3758568303B60690025ED67 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3758577303B606A0025ED67 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3758597303B606A0025ED67 /* background.js in Resources */,
+				D37585A0303B606A0025ED67 /* prepare-page.js in Resources */,
+				D375859A303B606A0025ED67 /* print.html in Resources */,
+				D375859D303B606A0025ED67 /* manifest.json in Resources */,
+				D375859E303B606A0025ED67 /* print.css in Resources */,
+				D375859F303B606A0025ED67 /* print.js in Resources */,
+				D375859C303B606A0025ED67 /* icons in Resources */,
+				D3758596303B606A0025ED67 /* extractor.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D3758558303B60690025ED67 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D375856C303B60690025ED67 /* ViewController.swift in Sources */,
+				D3758560303B60690025ED67 /* AppDelegate.swift in Sources */,
+				D375856A303B60690025ED67 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3758575303B606A0025ED67 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D375857F303B606A0025ED67 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D375857C303B606A0025ED67 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D3758578303B606A0025ED67 /* Tidy Article PDF Extension */;
+			targetProxy = D375857B303B606A0025ED67 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		D3758562303B60690025ED67 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D3758563303B60690025ED67 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		D375856D303B60690025ED67 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D375856E303B60690025ED67 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		D3758570303B60690025ED67 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D3758571303B60690025ED67 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D3758582303B606A0025ED67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D3758583303B606A0025ED67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D3758585303B606A0025ED67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tidy Article PDF Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tidy Article PDF Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.2;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.brianfinrow.tidyarticlepdf.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D3758586303B606A0025ED67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tidy Article PDF Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tidy Article PDF Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.2;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.brianfinrow.tidyarticlepdf.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D3758589303B606A0025ED67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tidy Article PDF/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tidy Article PDF";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.2;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.brianfinrow.tidyarticlepdf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D375858A303B606A0025ED67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tidy Article PDF/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tidy Article PDF";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.2;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.brianfinrow.tidyarticlepdf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D3758557303B60690025ED67 /* Build configuration list for PBXProject "Tidy Article PDF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3758582303B606A0025ED67 /* Debug */,
+				D3758583303B606A0025ED67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D3758584303B606A0025ED67 /* Build configuration list for PBXNativeTarget "Tidy Article PDF Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3758585303B606A0025ED67 /* Debug */,
+				D3758586303B606A0025ED67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D3758588303B606A0025ED67 /* Build configuration list for PBXNativeTarget "Tidy Article PDF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3758589303B606A0025ED67 /* Debug */,
+				D375858A303B606A0025ED67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D3758554303B60690025ED67 /* Project object */;
+}

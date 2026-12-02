@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta property="og:title" content="A compact test article">
+  <meta name="description" content="A useful subtitle">
+  <meta property="og:site_name" content="Example Press">
+  <meta name="author" content="Ada Example">
+  <meta property="article:published_time" content="2026-08-18T08:00:00-07:00">
+  <title>A compact test article</title>
+</head>
+<body>
+  <header><h1>A compact test article</h1><h2>A useful subtitle</h2></header>
+  <main>
+    <article>
+      <div class="entry-content">
+        <div data-testid="byline"><p>By</p><a href="/author/ada">Ada Example</a><p>,</p></div>
+        <p>This fixture provides a realistic opening paragraph with enough words for the extractor to recognize it as article content rather than navigation or an isolated caption. It deliberately contains more than eighty words before an early syndication notice because some publishers insert a legal marker between a summary and the full story. That marker must be removed by itself without deleting the useful paragraphs that follow it. The article introduction keeps explaining the subject in ordinary prose so the regression test accurately represents a substantial opening rather than a short metadata fragment.</p>
+        <figure>
+          <img src="https://example.test/lead-image.png?width=700&amp;height=467" width="900" height="600" alt="A useful lead image">
+          <figcaption>The lead image and its caption should appear exactly once.</figcaption>
+        </figure>
+        <figure><img src="https://example.test/lead-image.png?width=540&amp;size=1.499" width="540" height="360" alt="A useful lead image"></figure>
+        <p>This copy is for your personal, non-commercial use only. Distribution and use of this material are governed by our Subscriber Agreement and by copyright law.</p>
+        <p>Copyright ©2026 Example Press Company, Inc. Early syndication marker.</p>
+        <p>https://www.wsj.com/example/test-article</p>
+        <h2>A useful subtitle</h2>
+        <p>This summary was generated with AI and has been reviewed by an editor. Read more about how we use artificial intelligence in our journalism.</p>
+        <section class="ai-summary"><ul><li>This generated summary bullet must not be mixed into the full article.</li></ul><p>This summary was generated with AI and reviewed by an editor.</p></section>
+        <div class="ad-in-article"><p>Advertisement</p></div>
+        <p>The second paragraph contains <a href="/evidence">linked evidence</a>, <strong>bold text</strong>, and <em>emphasis</em> that should survive sanitization in the clean print view.</p>
+        <aside class="related-story"><p>Related Story</p></aside>
+        <p>The article continues with explanatory prose. Repeated sentences make the body substantial enough for scoring. The article continues with explanatory prose. Repeated sentences make the body substantial enough for scoring. The article continues with explanatory prose.</p>
+        <ul><li>The first useful point remains.</li><li>The second useful point remains.</li></ul>
+        <p>The closing paragraph should appear, while advertisements, scripts, buttons, and related-story furniture should not appear in the result.</p>
+        <p id="flow-paragraph"></p>
+        <p>Copyright ©2026 Example Press Company, Inc. All Rights Reserved. 1234567890abcdef</p>
+        <p>This author biography and everything after the copyright marker should be removed.</p>
+      </div>
+    </article>
+  </main>
+  <script>
+    const flow = document.querySelector("#flow-paragraph");
+    const sentence = "This continuous paragraph tests natural column flow while preserving useful inline article formatting across page boundaries. ";
+    flow.append(document.createTextNode(sentence.repeat(45)));
+    const link = document.createElement("a");
+    link.href = "https://example.test/flow-link";
+    link.textContent = "This linked phrase must survive a column boundary.";
+    flow.append(link, document.createTextNode(` ${sentence.repeat(45)}`));
+  </script>
+  <script src="../extractor.js"></script>
+  <pre id="extractor-result"></pre>
+  <script>
+    document.querySelector("#extractor-result").textContent = JSON.stringify(globalThis.__TIDY_ARTICLE_RESULT__);
+  </script>
+</body>
+</html>

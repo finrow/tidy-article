@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Print harness</title>
+  <link rel="stylesheet" href="../print.css">
+  <script>
+    const paragraph = "This synthetic article paragraph tests compact pagination, natural line wrapping, links, quotations, and readable spacing in a two-column work document. It intentionally repeats enough prose to exercise page fitting without copying any source article. ";
+    const contentHtml = [
+      "<div class='article-lead'><p>A short italic lead introduces the article and tests the press-release treatment.</p></div>",
+      "<figure><img src='../icons/icon-128.png' alt='Test image'><figcaption>A compact test figure and caption.</figcaption></figure>",
+      ...Array.from({ length: 31 }, (_, index) => `<p>${paragraph} Paragraph ${index + 1} includes <a href='https://example.com'>a source link</a>.</p>`),
+      "<h2>Background</h2>",
+      "<ul><li>The first list item tests a compact bullet.</li><li>The second list item tests wrapping across two lines when needed.</li></ul>",
+      "<p><strong>Contacts</strong><br>Example Person, example@example.com</p>"
+    ].join("");
+    const job = {
+      title: "A synthetic article for two-column pagination testing",
+      subtitle: "The preview should choose the largest readable size that fits within two pages",
+      author: "Ada Example",
+      published: "Aug. 18, 2026",
+      sourceName: "Example Press",
+      url: "https://example.com/article",
+      contentHtml,
+      wordCount: 1040,
+      warnings: []
+    };
+    globalThis.__TIDY_ARTICLE_TEST_JOB__ = job;
+  </script>
+</head>
+<body>
+  <header class="toolbar" aria-label="PDF controls">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <div><strong>Tidy Article PDF</strong><span id="status">Preparing article…</span></div>
+    </div>
+    <div class="controls">
+      <label>Fit within
+        <select id="target-pages"><option value="1">1 page</option><option value="2" selected>2 pages</option><option value="3">3 pages</option><option value="99">No page target</option></select>
+      </label>
+      <button id="smaller" type="button">A−</button>
+      <button id="larger" type="button">A+</button>
+      <button id="print" class="primary" type="button">Print / Save PDF</button>
+    </div>
+  </header>
+  <div id="notice" class="notice" hidden></div>
+  <main id="pages" aria-live="polite"></main>
+  <div id="source-stream" class="source-stream" aria-hidden="true"></div>
+  <template id="page-template"><section class="page"><div class="page-grid"><div class="column"></div><div class="column"></div></div></section></template>
+  <script src="../print.js"></script>
+</body>
+</html>

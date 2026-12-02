@@ -1,0 +1,271 @@
+:root {
+  --body-size: 10pt;
+  --body-leading: 1.24;
+  --page-width: 8.5in;
+  --page-height: 11in;
+  --page-margin: 0.5in;
+  --column-gap: 0.135in;
+  --ink: #1b1b1b;
+  --blue: #2457d6;
+  --preview-scale: 1;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #eef1f5;
+  color: var(--ink);
+  font-family: Aptos, "Avenir Next", Avenir, Arial, sans-serif;
+}
+
+.toolbar {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  padding: 10px 18px;
+  border-bottom: 1px solid #d5dae2;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 2px 10px rgba(23, 31, 45, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+.brand, .controls { display: flex; align-items: center; gap: 10px; }
+.brand > div { display: grid; gap: 2px; }
+.brand strong { font-size: 14px; }
+.brand span:not(.brand-mark) { color: #5d6572; font-size: 12px; }
+
+.brand-mark {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--blue);
+  color: white;
+  font-size: 22px;
+  font-weight: 750;
+}
+
+.controls label { color: #4c5563; font-size: 12px; }
+button, select {
+  min-height: 34px;
+  border: 1px solid #c7ced9;
+  border-radius: 7px;
+  background: white;
+  color: #202632;
+  font: 600 13px/1 Aptos, "Avenir Next", Arial, sans-serif;
+}
+button { min-width: 38px; padding: 0 11px; cursor: pointer; }
+select { margin-left: 4px; padding: 0 8px; }
+button:hover, select:hover { border-color: #8f9aaa; }
+button.primary { border-color: var(--blue); background: var(--blue); color: white; }
+
+.notice {
+  max-width: 8.5in;
+  margin: 14px auto 0;
+  padding: 10px 13px;
+  border: 1px solid #f0c36a;
+  border-radius: 8px;
+  background: #fff7df;
+  color: #694c0b;
+  font-size: 13px;
+}
+
+#pages { padding: 22px 0 48px; }
+
+.page {
+  width: var(--page-width);
+  height: var(--page-height);
+  margin: 0 auto 22px;
+  padding: var(--page-margin);
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 10px 30px rgba(25, 32, 45, 0.14);
+  break-after: page;
+}
+
+.page:last-child { break-after: auto; }
+
+.page-grid {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: var(--column-gap);
+}
+
+.column {
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  font-size: var(--body-size);
+  line-height: var(--body-leading);
+}
+
+.column p,
+.column blockquote,
+.column figure,
+.column ul,
+.column ol,
+.column table,
+.column .list-line {
+  margin: 0 0 0.11in;
+}
+
+.column p { orphans: 2; widows: 2; }
+.column .continues-next { margin-bottom: 0; }
+.column h2, .column h3, .column h4 { break-after: avoid; }
+.column h2 { margin: 0.13in 0 0.055in; font-size: 1.12em; line-height: 1.15; }
+.column h3 { margin: 0.11in 0 0.045in; font-size: 1.03em; line-height: 1.15; }
+.column h4 { margin: 0.09in 0 0.04in; font-size: 1em; line-height: 1.15; }
+.column a { color: #2f66df; text-decoration: none; }
+.column blockquote { padding-left: 0.12in; border-left: 2px solid #cbd3df; }
+.column sup, .column sub { font-size: 0.72em; }
+
+.doc-title {
+  margin: 0 0 0.11in;
+  font-size: 16pt;
+  font-weight: 750;
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+}
+
+.doc-subtitle {
+  margin: 0 0 0.08in;
+  font-size: 11pt;
+  line-height: 1.26;
+}
+
+.doc-meta {
+  margin: 0 0 0.08in;
+  font-size: 9.5pt;
+  line-height: 1.2;
+}
+
+.doc-url {
+  margin: 0 0 0.08in;
+  font-size: 8.5pt;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.doc-meta a { font-weight: 650; }
+.article-lead { font-style: italic; }
+.article-lead + p { margin-top: 0.04in; }
+
+.column figure { break-inside: avoid; }
+.column figure img,
+.column > img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: 3.1in;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.column figcaption {
+  margin-top: 0.025in;
+  font-size: 0.86em;
+  font-style: italic;
+  line-height: 1.18;
+}
+
+.list-line {
+  display: grid;
+  grid-template-columns: 0.18in minmax(0, 1fr);
+  gap: 0.025in;
+  break-inside: avoid;
+}
+
+.list-line .marker { font-weight: 650; text-align: right; }
+.list-line .list-content > :first-child { margin-top: 0; }
+.list-line .list-content > :last-child { margin-bottom: 0; }
+
+.column table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85em;
+  line-height: 1.18;
+}
+.column th, .column td { padding: 3px 4px; border: 1px solid #cbd3df; vertical-align: top; }
+.column th { background: #f0f3f7; font-weight: 700; }
+
+.continued::after {
+  content: " (continued)";
+  color: #687282;
+  font-size: 0.86em;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.source-stream {
+  position: fixed;
+  left: -10000px;
+  top: 0;
+  width: calc((var(--page-width) - 2 * var(--page-margin) - var(--column-gap)) / 2);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.error-card {
+  max-width: 620px;
+  margin: 80px auto;
+  padding: 28px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 12px 36px rgba(25, 32, 45, 0.14);
+}
+.error-card h1 { margin-top: 0; font-size: 24px; }
+.error-card p { color: #525d6c; line-height: 1.5; }
+
+@page { size: Letter portrait; margin: 0; }
+
+@media (max-width: 900px) {
+  .toolbar {
+    align-items: flex-start;
+    gap: 10px;
+    padding: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 10px max(12px, env(safe-area-inset-left));
+  }
+  .controls { flex-wrap: wrap; justify-content: flex-end; }
+  .controls label > span { display: none; }
+  button, select { min-height: 44px; }
+  #pages { overflow-x: hidden; padding: 14px 12px 36px; }
+  .page { zoom: var(--preview-scale); }
+  .notice { margin: 12px; }
+}
+
+@media (max-width: 600px) {
+  .toolbar { display: grid; grid-template-columns: 1fr; }
+  .brand { width: 100%; }
+  .controls {
+    display: grid;
+    width: 100%;
+    grid-template-columns: minmax(120px, 1fr) 48px 48px;
+    gap: 8px;
+  }
+  .controls label, .controls select { width: 100%; }
+  .controls select { margin-left: 0; }
+  .controls .primary { grid-column: 1 / -1; }
+}
+
+/* Keep this after every screen-size rule. On iPhone, print media still matches
+   the narrow viewport, so the mobile preview zoom must be forcefully reset. */
+@media print {
+  html, body { width: 8.5in; background: white; }
+  .toolbar, .notice, .source-stream { display: none !important; }
+  #pages { padding: 0; overflow: visible; }
+  .page {
+    margin: 0;
+    box-shadow: none;
+    zoom: 1 !important;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tidy Article PDF</title>
+  <link rel="stylesheet" href="print.css">
+</head>
+<body>
+  <header class="toolbar" aria-label="PDF controls">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <div>
+        <strong>Tidy Article PDF</strong>
+        <span id="status">Preparing article…</span>
+      </div>
+    </div>
+    <div class="controls">
+      <label>
+        <span>Fit within</span>
+        <select id="target-pages">
+          <option value="1">1 page</option>
+          <option value="2">2 pages</option>
+          <option value="3">3 pages</option>
+          <option value="99" selected>No page target</option>
+        </select>
+      </label>
+      <button id="smaller" type="button" title="Make body text smaller">A−</button>
+      <button id="larger" type="button" title="Make body text larger">A+</button>
+      <button id="print" class="primary" type="button">Print / Save PDF</button>
+    </div>
+  </header>
+
+  <div id="notice" class="notice" hidden></div>
+  <main id="pages" aria-live="polite"></main>
+  <div id="source-stream" class="source-stream" aria-hidden="true"></div>
+
+  <template id="page-template">
+    <section class="page">
+      <div class="page-grid">
+        <div class="column"></div>
+        <div class="column"></div>
+      </div>
+    </section>
+  </template>
+  <script src="print.js"></script>
+</body>
+</html>
